@@ -1,0 +1,64 @@
+{
+  "Tech": [
+    {
+      "name": "Dell Inspiron 15",
+      "img": "https://example.com/images/dell-inspiron-15.jpg",
+      "price": 650,
+      "description": "A reliable 15-inch laptop with Intel i5, 8GB RAM, and 256GB SSD."
+    },
+    {
+      "name": "HP Pavilion 14",
+      "img": "https://example.com/images/hp-pavilion-14.jpg",
+      "price": 720,
+      "description": "Slim and lightweight laptop with Intel i7, 16GB RAM, and 512GB SSD."
+    },
+    {
+      "name": "Apple MacBook Air M2",
+      "img": "https://example.com/images/macbook-air-m2.jpg",
+      "price": 1199,
+      "description": "Ultra-thin laptop powered by Apple M2 chip, 8GB RAM, and 256GB SSD."
+    },
+    {
+      "name": "Lenovo ThinkPad X1 Carbon",
+      "img": "https://example.com/images/thinkpad-x1-carbon.jpg",
+      "price": 1350,
+      "description": "Business-class laptop with Intel i7, 16GB RAM, 512GB SSD, and durable build."
+    },
+    {
+      "name": "Asus ZenBook 13",
+      "img": "https://example.com/images/asus-zenbook-13.jpg",
+      "price": 950,
+      "description": "Lightweight ultrabook with Intel i5, 8GB RAM, 512GB SSD, and OLED display."
+    },
+    {
+      "name": "Acer Aspire 5",
+      "img": "https://example.com/images/acer-aspire-5.jpg",
+      "price": 550,
+      "description": "Budget-friendly laptop with Intel i3, 8GB RAM, and 256GB SSD."
+    },
+    {
+      "name": "MSI GF63 Thin",
+      "img": "https://example.com/images/msi-gf63-thin.jpg",
+      "price": 899,
+      "description": "Gaming laptop with Intel i5, GTX 1650, 8GB RAM, and 512GB SSD."
+    },
+    {
+      "name": "Razer Blade 15",
+      "img": "https://example.com/images/razer-blade-15.jpg",
+      "price": 1899,
+      "description": "Premium gaming laptop with Intel i7, RTX 3060, 16GB RAM, and 1TB SSD."
+    },
+    {
+      "name": "Samsung Galaxy Book Pro",
+      "img": "https://example.com/images/galaxy-book-pro.jpg",
+      "price": 1100,
+      "description": "Ultra-light laptop with AMOLED display, Intel i7, 16GB RAM, and 512GB SSD."
+    },
+    {
+      "name": "Microsoft Surface Laptop 5",
+      "img": "https://example.com/images/surface-laptop-5.jpg",
+      "price": 1300,
+      "description": "Sleek laptop with Intel i5, 8GB RAM, 512GB SSD, and touchscreen support."
+    }
+  ]
+}
